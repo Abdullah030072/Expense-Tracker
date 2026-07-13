@@ -95,7 +95,7 @@ class ExpenseTracker:
 
         self.expenses.to_csv(self.file_name, index=False)
 
-        print("\nExpense Added Successfully!")
+        print("\nExpense Added Successfully.")
 
     # ===========================
     # View All Expenses
